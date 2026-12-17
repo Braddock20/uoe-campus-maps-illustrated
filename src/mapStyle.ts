@@ -24,7 +24,7 @@ export const BASEMAPS: Basemap[] = [
     id: "uoe-illustrated",
     label: "UoE Illustrated",
     kind: "vector-canvas",
-    background: "#091f2b",
+    background: "#f7f2e7",
     attribution: "UoE Campus Maps · exact campus geometry · " + OSM_ATTR,
     maxzoom: 20,
     note: "Illustrated campus map — exact building and landscape geometry"
@@ -132,21 +132,21 @@ export function overlayTheme(basemapId: string) {
   const sat = basemapId === "satellite" || basemapId === "hybrid";
   if (illustrated) {
     return {
-      buildingFill: "#f4c98b",
-      buildingLine: "#fff0c7",
-      campusBuildingFill: "#f5b86b",
-      campusBuildingLine: "#fff4d6",
-      roadCase: "#06151e",
-      roadFill: "#e8d6b0",
-      path: "#88d7c5",
-      vegetation: "#2d9b72",
-      vegetationOpacity: 0.94,
-      sports: "#2b9874",
-      label: "#f7e8c6",
-      labelHalo: "#123242",
-      boundary: "#70d6c1",
-      verifiedFill: "#e9a45f",
-      verifiedLine: "#ffe1a8",
+      buildingFill: "#e4d7bc",
+      buildingLine: "#bcae93",
+      campusBuildingFill: "#d9c49d",
+      campusBuildingLine: "#a48e68",
+      roadCase: "#d2d0c9",
+      roadFill: "#fffdf8",
+      path: "#b4c9ad",
+      vegetation: "#cfe2c3",
+      vegetationOpacity: 0.72,
+      sports: "#b9d5b0",
+      label: "#35424a",
+      labelHalo: "#fffdf8",
+      boundary: "#a7b8a2",
+      verifiedFill: "#eadfca",
+      verifiedLine: "#ad956c",
     };
   }
   if (dark) {
